@@ -25,7 +25,10 @@ class MockNotification extends Notification
 
     public function toArray($notifiable)
     {
-        return ['message' => 'Test Data'];
+        return [
+            'subject' => 'Test Subject',
+            'message' => 'Test Data',
+        ];
     }
 }
 
